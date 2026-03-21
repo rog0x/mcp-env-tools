@@ -1,3 +1,5 @@
+[![MCP Server](https://glama.ai/mcp/servers/rog0x/mcp-env-tools/badges/score.svg)](https://glama.ai/mcp/servers/rog0x/mcp-env-tools)
+
 # @rog0x/mcp-env-tools
 
 MCP server providing environment and configuration tools for AI agents. Helps with parsing `.env` files, generating templates, checking ports, inspecting system info, and verifying tool dependencies.
